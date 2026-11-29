@@ -8,6 +8,8 @@ A remote MCP server that turns drafts into Korean government-style HWPX reports,
 
 `https://onmunseo.kr/mcp/gov`
 
+Part of On Document · stars and release news live in the [main repository](https://github.com/on-munseo/on-munseo.github.io)
+
 </div>
 
 Turns Markdown or a `structure` into a Korean government-style document file — report, plan, result report, press release, internal draft or public notice (`on_write_gov`): HumanMyeongjo (휴먼명조) and HY HeadLine M (HY헤드라인M) fonts, chapter bars, □ ○ - indented levels, table captions and units, and a cover and table of contents for plans and result reports. Unless you name a template, reports and plans follow the style of the national emergency-medical-care master plan (Ministry of Health and Welfare). It also fills 66 example templates, turns text into official tables, data into chart images and bullet lists into diagram images. Everything is rule-based (no AI) and nothing that is not in the draft is added. For tables, charts and diagrams, if a single number would be lost you get the reason instead of a result; `on_write_gov` reads the finished file back and reports the comparison in `check`.
